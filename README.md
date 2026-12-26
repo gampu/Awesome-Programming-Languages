@@ -13,6 +13,10 @@ The list is lexicographically sorted by language name. If you want to add an ent
 ## Arturo
 - [Arturo on Github](https://github.com/arturo-lang/arturo)
 
+## Brakvo
+- [Brakvo on Github](https://github.com/shaseypr/Brakvo)
+- [Brakvo website](https://brakvo.pages.dev/landing.html?utm_source=github-awesome)
+
 ## C
 - [GCC on GNU](https://gcc.gnu.org/git/?p=gcc.git;a=tree)
 - [GCC on Github(Mirror)](https://github.com/gcc-mirror/gcc)
